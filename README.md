@@ -1,6 +1,6 @@
 # Phosphor in Motion
 
-A small collection of animated Phosphor icons. Browse seven icons in six Phosphor styles (thin, light, regular, bold, fill and duotone), customize them and download standalone animated SVGs from the catalog.
+A small collection of animated Phosphor icons. Browse 86 icons in six Phosphor styles (thin, light, regular, bold, fill and duotone), customize them and download standalone animated SVGs from the catalog.
 
 ## Run locally
 
